@@ -354,3 +354,4 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 <p align="center">
   Built with ❤️ for farmers across Africa and beyond
 </p>
+# farm-manager-hackathon
